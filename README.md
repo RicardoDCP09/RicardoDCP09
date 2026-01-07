@@ -3,27 +3,40 @@
 </div>
 
 <div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ricardo_Colmenares-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-colmenares-a54a9731b/)
-  [![Email](https://img.shields.io/badge/Email-Contáctame-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Mricardocolmenaresdp@hotmail.com)
-  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ricardo_Colmenares-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-colmenares-a54a9731b/)
+[![Email](https://img.shields.io/badge/Email-Contáctame-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Mricardocolmenaresdp@hotmail.com)
+
 </div>
-
-<br />
-
-### 👨‍💻 Sobre mí
-
-> *Estudiante de doble titulación en **Ingeniería de Sistemas e Informática** con enfoque en Arquitectura de Software e Inteligencia Artificial.*
-
-Actualmente, estoy evolucionando mi perfil hacia la **Ingeniería de IA**, integrando LLMs (como Google Gemini) en aplicaciones web modernas y escalables para resolver problemas complejos.
-
-* 🔭 **Actualmente trabajando en:** Integración de agentes de IA en entornos web.
-* 🌱 **Aprendiendo:** Arquitecturas RAG (Retrieval-Augmented Generation) y Fine-tuning.
-* ⚡ **Filosofía:** *"Valoro la orientación de profesionales senior para pulir mis habilidades y aportar calidad real".*
 
 ---
 
-### 🛠️ Tech Stack
+## 👨‍💻 Sobre mí
+
+> *Estudiante de doble titulación en **Ingeniería de Sistemas e Informática**, con interés en Arquitectura de Software e IA aplicada.*
+
+Soy **Full Stack Developer** con experiencia en el desarrollo de **sistemas web administrativos**, enfocados en la organización de procesos, control de accesos, manejo de datos y escalabilidad.
+
+En paralelo, integro **Inteligencia Artificial** en aplicaciones web como una **herramienta práctica**, utilizando LLMs para automatizar tareas, asistir a usuarios y mejorar la experiencia dentro de productos reales.
+
+Mi enfoque es construir software sólido primero y, sobre esa base, incorporar IA de forma responsable y útil.
+
+---
+
+### 🔍 Actualmente
+
+- 🔭 **Trabajando en:**  
+  Desarrollo de aplicaciones web con **React y Node.js**, dashboards administrativos, control de accesos (RBAC) e integración progresiva de funcionalidades basadas en IA.
+
+- 🌱 **Aprendiendo:**  
+  Uso práctico de **LLMs**, arquitecturas **RAG (Retrieval-Augmented Generation)**, consumo de APIs de IA y patrones de integración en aplicaciones web.
+
+- ⚡ **Filosofía de trabajo:**  
+  *Construir bien las bases, aprender de quienes tienen más experiencia y aplicar la tecnología con criterio y propósito.*
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -38,12 +51,66 @@ Actualmente, estoy evolucionando mi perfil hacia la **Ingeniería de IA**, integ
 
 ---
 
-### 📂 Proyectos Destacados
+## 📂 Proyectos Destacados
 
-| Proyecto | Descripción | Stack Principal |
-| :--- | :--- | :--- |
-| **🎓 ScholarHub** | Sistema de gestión de recursos universitarios con control de roles (RBAC) robusto. | `React` `TypeScript` `PostgreSQL` |
-| **🏛️ Bienes Nacionales** | Dashboard administrativo para auditoría y control fiscal de activos gubernamentales. | `React` `Node.js` `SQL` |
-| **🏋️ Gym System** | Sistema administrativo para gimnasios con autenticación JWT y métricas en tiempo real. | `React` `Core UI` `Railway` |
+### 🏛️ Gestión de Bienes Nacionales
+**Dashboard administrativo para auditoría y control de activos**, orientado a entornos institucionales.
+
+- Visualización y gestión de bienes.
+- Soporte para procesos administrativos y fiscales.
+- Arquitectura separada frontend / backend.
+
+🔗 **Repositorios:**
+- Frontend: https://github.com/Bit9-A/SistBienes-Frontend
+- Backend: https://github.com/Bit9-A/SistBienes-Backend
+
+**Stack:** `React` `Node.js` `SQL`
 
 ---
+
+### 🎓 ScholarHub
+**Sistema de gestión académica y de recursos universitarios**, enfocado en organización institucional y control de accesos.
+
+- Implementación de **RBAC** (roles y permisos).
+- Gestión estructurada de usuarios y recursos.
+- Arquitectura pensada para escalabilidad y mantenibilidad.
+
+🔗 **Repositorios:**
+- Frontend: https://github.com/RicardoDCP09/ScholarHub-Frontend
+- Backend: https://github.com/RicardoDCP09/ScholarHub-Backend
+
+**Stack:** `React` `TypeScript` `PostgreSQL`
+
+---
+
+### 🏋️ Gym Management System
+**Sistema administrativo para gimnasios**, enfocado en la gestión operativa.
+
+- Autenticación mediante **JWT**.
+- Gestión de usuarios, membresías y métricas.
+- Arquitectura modular orientada al crecimiento.
+
+🔗 **Repositorios:**
+- Frontend: https://github.com/RicardoDCP09/Gym-Management-Project-FrontEnd
+- Backend: https://github.com/RicardoDCP09/Gym-Management-Project-Backend
+
+**Stack:** `React` `Core UI` `Railway`
+
+---
+
+## 🎯 Objetivo Profesional
+
+Continuar creciendo como **Software Engineer**, fortaleciendo mis habilidades en desarrollo full stack y evolucionando progresivamente hacia la **IA aplicada**, siempre desde un enfoque práctico, escalable y orientado a problemas reales.
+
+---
+
+## 📌 Nota para recruiters
+
+- Perfil **técnico y honesto**.
+- Experiencia real construyendo sistemas funcionales.
+- Interés claro en **IA aplicada**, no marketing.
+- Abierto a aprender, mejorar y asumir retos técnicos.
+
+---
+
+⭐ *Si algo de este perfil te resulta interesante, no dudes en contactarme.*
